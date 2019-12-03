@@ -1,7 +1,7 @@
-In many of our Python workshops we will be use [Jupyter Notebooks](http://jupyter.org/) as our Integrated Development Environment (IDE), and the [Anaconda](https://www.continuum.io/) distribution of Python.
+In many of our Python workshops we will be use [Jupyter Notebooks](http://jupyter.org/) as our Integrated Development Environment (IDE), and the [Anaconda](https://www.anaconda.com/) distribution of Python.
 
 ## Anaconda
-Anaconda is a software application that packages together different Python versions and a package manager. There are other options out there, like using your distribution's Python version, or [`pyenv`](https://github.com/pyenv/pyenv), but we won't be covering the setup for those. Therefore, the first thing to do is to download and install the [Anaconda Navigator](https://www.continuum.io/downloads) graphical installer for Python 3.5 (or higher).
+Anaconda is a software application that packages together different Python versions and a package manager. There are other options out there, like using your distribution's Python version, or [`pyenv`](https://github.com/pyenv/pyenv), but we won't be covering the setup for those. Therefore, the first thing to do is to download and install the [Anaconda Navigator](https://www.anaconda.com/distribution/#download-section) graphical installer for Python 3.5 (or higher).
 
 ## Jupyter Notebooks
 > The Jupyter Notebook App is a server-client application that allows editing and running “notebook“ documents via a web browser [...] In addition to displaying/editing/running notebook documents, the Jupyter Notebook App has a “Dashboard” (Notebook Dashboard), a “control panel” showing local files and allowing to open notebook documents or shutting down their kernels.
